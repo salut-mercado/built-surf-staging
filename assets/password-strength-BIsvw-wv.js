@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./vendor-lazy~password-strength-Bnmiv4s4.js";var r=new t({dictionary:e,graphs:n});function i(e){return r.check(e).score}export{i as estimatePasswordScore};
