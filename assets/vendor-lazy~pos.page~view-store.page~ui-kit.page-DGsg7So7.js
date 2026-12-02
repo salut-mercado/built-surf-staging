@@ -1,0 +1,1 @@
+import{Lr as e}from"./vendor-Hno7uEz5.js";var t=e(`minus`,[[`path`,{d:`M5 12h14`,key:`1ays0h`}]]);export{t};
