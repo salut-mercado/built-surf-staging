@@ -1,1 +1,0 @@
-import{wt as e}from"./index-C6SWlpbE.js";async function t({storeId:t,hasCurrentDraft:n,startRevision:r,navigate:i}){if(t){if(n)i(e.stores.inventoryRevision(t));else try{await r.mutateAsync({storeId:t}),i(e.stores.inventoryRevision(t))}catch{}}}export{t};
