@@ -1,0 +1,1 @@
+function e(){if(typeof window<`u`)return window.salutDesktop}function t(){e()?.flushDesktopStorage?.()}function n(){return{isDesktop:!!e()}}export{n,e as r,t};
