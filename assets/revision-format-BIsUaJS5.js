@@ -1,0 +1,1 @@
+import{li as e}from"./vendor-ByTMAq1H.js";var t=t=>new e(t).toDecimalPlaces(0).toString();function n(e){let t=e.packs.filter(e=>!e.archivedAt&&e.barcode);return(t.find(e=>e.isDefault)??t[0])?.barcode}function r(e){return e.isNegative()?e.toFixed():`+${e.toFixed()}`}function i(e){let t=Number(e);return Number.isInteger(t)&&t>=0&&t<=100}export{i,r as n,t as r,n as t};
