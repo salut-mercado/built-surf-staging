@@ -1,1 +1,0 @@
-import{wa as e}from"./vendor-Bi93r8rA.js";function t(t){let n=t===void 0?`en`:t,{i18n:r}=e();return r.resolvedLanguage??r.language??n}export{t};
