@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./vendor-lazy~password-Bnmiv4s4.js";var r=new t({dictionary:e,graphs:n,maxLength:100}),i=e=>r.check(e).score;export{i as scorePassword};
