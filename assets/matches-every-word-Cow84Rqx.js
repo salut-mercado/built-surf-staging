@@ -1,0 +1,1 @@
+function e(e){return e.normalize(`NFD`).replace(/\p{M}/gu,``).toLowerCase()}function t(t,n){let r=e(t);return e(n).trim().split(/\s+/).every(e=>r.includes(e))}export{t};
