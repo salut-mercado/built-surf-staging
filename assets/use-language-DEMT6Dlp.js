@@ -1,0 +1,1 @@
+import{Ra as e}from"./vendor-BrJ8hLVc.js";function t(t){let n=t===void 0?`en`:t,{i18n:r}=e();return r.resolvedLanguage??r.language??n}export{t};
